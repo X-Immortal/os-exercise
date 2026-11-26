@@ -1,0 +1,36 @@
+# Tooling / IDE
+.idea/
+.agents/
+.codex
+
+# Kernel module build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+.*.cmd
+.tmp_versions/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Large archives, disk images, and extracted benchmark sources
+*.tar
+*.img
+lab5/iozone3_489/
+
+# Compiled user-space executables
+lab2/interrupt_priority
+lab2/timer_interrupt
+lab2/trap_exp
+lab3/process_exp2/process_exp
+lab4/task3/illusion
+lab4/task4/demand_paging
+lab4/task5/target
+lab4/task5/v2p
+lab5/task1/my_char_dev/test_app
+lab6/assignment2/user_app
+lab6/task1/user_app
